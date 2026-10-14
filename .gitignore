@@ -1,3 +1,20 @@
+# Coursework required safety: never commit local secrets, credentials, downloads, and data extracts
+*.json
+*.key
+*.env
+credentials/
+*.csv
+*.tsv
+*.parquet
+*.gz
+data/
+extracts/
+
+# IDE & OS files
+.idea/
+.DS_Store
+Thumbs.db
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
