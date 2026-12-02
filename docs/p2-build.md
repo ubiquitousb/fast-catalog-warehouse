@@ -112,3 +112,8 @@ The pipeline must be executed sequentially:
 ### AI and Tool Accountability
 * **Consequential AI Assistance:** AI aided in generating the BigQuery DDL/DML templates for the multi-genre unnesting array logic and drafting the Markdown acceptance report format.
 - **Independent Verification:** All SQL scripts were independently executed in BigQuery Studio against project `seis732-fast-catalog-project`. Resulting row counts (1,068,146 basics; 1,729,742 ratings; 426,049 curated; 710,159 bridge pairs) and check outputs (including diagnosing and resolving the 1,141.86-minute rounding drift to 0.0)[cite: 2, 3] were inspected and confirmed directly in the console.
+
+---
+
+## Milestone P3 Continuation
+The Serving layer build, upstream reconciliation, and changed-input trace are documented in **[docs/p3-serve.md](p3-serve.md)** (backed by [`sql/05_serve.sql`](../sql/05_serve.sql) and [`sql/06_p3_checks.sql`](../sql/06_p3_checks.sql)).

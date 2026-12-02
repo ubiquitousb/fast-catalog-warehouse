@@ -1,6 +1,6 @@
 # P1 Plan: Grain, Model, History & Pipeline Plan
 **Project:** FAST Catalog Intelligence (FCI)  
-## Milestone P1  
+**Deliverable:** Milestone P1 
 
 ---
 
